@@ -277,3 +277,15 @@ servers you trust for anything that matters.
 <br>
 <sub>Built for people who would rather use the internet than spend an hour a week testing proxies.</sub>
 </div>
+
+<!-- jala:footer:start -->
+---
+
+### Connect & support
+
+- Website: [bineret.com](https://bineret.com)
+- Telegram: [@Bineretweb](https://t.me/Bineretweb)
+- GitHub: [@morpheusadam](https://github.com/morpheusadam)
+
+If this project is useful to you, a star helps other people find it.
+<!-- jala:footer:end -->
