@@ -1,3 +1,5 @@
+> **Moved:** this project now lives in [v2ray-config/apps/v2rayN-Pro-Max](https://github.com/morpheusadam/v2ray-config/tree/main/apps/v2rayN-Pro-Max). This repo is archived (read-only); releases stay available here.
+
 # v2rayN Pro Max
 
 v2rayN Pro Max is a V2Ray / Xray client for Windows and Linux, for people who use free subscription links and would rather have the client test and pick working servers than do it by hand.
